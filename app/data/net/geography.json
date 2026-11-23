@@ -1754,6 +1754,28 @@
     "confidenceScore": 98.57
   },
   {
+    "id": "fr-marseille-bouches-du-rhone",
+    "sourceLabel": "Marseille, Bouches-du-Rhône",
+    "countryCode": "FR",
+    "matchedName": "Marseille",
+    "toponymName": "Marseille",
+    "adminName1": "Région PACA",
+    "adminName2": "Bouches-du-Rhône",
+    "geonameId": 2995469,
+    "featureClass": "P",
+    "featureCode": "PPLA",
+    "latitude": 43.29695,
+    "longitude": 5.38107,
+    "mapX": 51.4947,
+    "mapY": 25.9461,
+    "artistCount": 1,
+    "artists": [
+      "Dagoba"
+    ],
+    "status": "matched",
+    "confidenceScore": 109.91
+  },
+  {
     "id": "fr-marseille-provence-alpes-cote-d-azur",
     "sourceLabel": "Marseille, Provence-Alpes-Côte d'Azur",
     "countryCode": "FR",
@@ -2247,8 +2269,9 @@
     "longitude": -4.25763,
     "mapX": 48.8173,
     "mapY": 18.9638,
-    "artistCount": 1,
+    "artistCount": 2,
     "artists": [
+      "Bleed from Within",
       "Mutha's Day Out"
     ],
     "status": "matched",
@@ -2789,6 +2812,28 @@
     ],
     "status": "matched",
     "confidenceScore": 109.73
+  },
+  {
+    "id": "hu-mezokovacshaza-bekes",
+    "sourceLabel": "Mezőkovácsháza, Békés",
+    "countryCode": "HU",
+    "matchedName": "Mezőkovácsháza",
+    "toponymName": "Mezőkovácsháza",
+    "adminName1": "Bekes County",
+    "adminName2": "",
+    "geonameId": 717656,
+    "featureClass": "P",
+    "featureCode": "PPLA2",
+    "latitude": 46.4,
+    "longitude": 20.91667,
+    "mapX": 55.8102,
+    "mapY": 24.2222,
+    "artistCount": 1,
+    "artists": [
+      "Ektomorf"
+    ],
+    "status": "matched",
+    "confidenceScore": 95.76
   },
   {
     "id": "id-garut-java-occidental",
@@ -3670,6 +3715,28 @@
     ],
     "status": "matched",
     "confidenceScore": 86.26
+  },
+  {
+    "id": "se-eksjo-smaland",
+    "sourceLabel": "Eksjö, Småland",
+    "countryCode": "SE",
+    "matchedName": "Eksjö",
+    "toponymName": "Eksjö",
+    "adminName1": "Jönköping",
+    "adminName2": "Eksjö Kommun",
+    "geonameId": 2716437,
+    "featureClass": "P",
+    "featureCode": "PPLA2",
+    "latitude": 57.66643,
+    "longitude": 14.97205,
+    "mapX": 54.1589,
+    "mapY": 17.9631,
+    "artistCount": 1,
+    "artists": [
+      "Orbit Culture"
+    ],
+    "status": "matched",
+    "confidenceScore": 83.01
   },
   {
     "id": "se-eskilstuna-sodermanland",
@@ -4557,6 +4624,28 @@
     "confidenceScore": 108.4
   },
   {
+    "id": "us-charleston-virginie-occidentale",
+    "sourceLabel": "Charleston, Virginie-Occidentale",
+    "countryCode": "US",
+    "matchedName": "Charleston",
+    "toponymName": "Charleston",
+    "adminName1": "Virginie-Occidentale",
+    "adminName2": "Comté de Kanawha",
+    "geonameId": 4801859,
+    "featureClass": "P",
+    "featureCode": "PPLA",
+    "latitude": 38.34982,
+    "longitude": -81.63262,
+    "mapX": 27.3243,
+    "mapY": 28.6945,
+    "artistCount": 1,
+    "artists": [
+      "Byzantine"
+    ],
+    "status": "matched",
+    "confidenceScore": 108.01
+  },
+  {
     "id": "us-chicago-illinois",
     "sourceLabel": "Chicago, Illinois",
     "countryCode": "US",
@@ -4617,8 +4706,9 @@
     "longitude": -81.69541,
     "mapX": 27.3068,
     "mapY": 26.9447,
-    "artistCount": 7,
+    "artistCount": 8,
     "artists": [
+      "Chimaira",
       "Filter",
       "Integrity",
       "Mushroomhead",
@@ -4719,6 +4809,28 @@
     ],
     "status": "matched",
     "confidenceScore": 109.0
+  },
+  {
+    "id": "us-el-paso-texas",
+    "sourceLabel": "El Paso, Texas",
+    "countryCode": "US",
+    "matchedName": "El Paso",
+    "toponymName": "El Paso",
+    "adminName1": "Texas",
+    "adminName2": "Comté d'El Paso",
+    "geonameId": 5520993,
+    "featureClass": "P",
+    "featureCode": "PPLA2",
+    "latitude": 31.75872,
+    "longitude": -106.48693,
+    "mapX": 20.4203,
+    "mapY": 32.3563,
+    "artistCount": 1,
+    "artists": [
+      "Pissing Razors"
+    ],
+    "status": "matched",
+    "confidenceScore": 109.75
   },
   {
     "id": "us-el-sobrante-californie",
@@ -5119,6 +5231,29 @@
     "confidenceScore": 108.92
   },
   {
+    "id": "us-la-nouvelle-orleans-louisiane",
+    "sourceLabel": "La Nouvelle-Orléans, Louisiane",
+    "countryCode": "US",
+    "matchedName": "New Orleans",
+    "toponymName": "New Orleans",
+    "adminName1": "Louisiane",
+    "adminName2": "Paroisse d'Orleans",
+    "geonameId": 4335045,
+    "featureClass": "P",
+    "featureCode": "PPLA2",
+    "latitude": 29.95465,
+    "longitude": -90.07507,
+    "mapX": 24.9791,
+    "mapY": 33.3585,
+    "artistCount": 2,
+    "artists": [
+      "Down",
+      "Exhorder"
+    ],
+    "status": "matched",
+    "confidenceScore": 109.34
+  },
+  {
     "id": "us-lodi-new-jersey",
     "sourceLabel": "Lodi, New Jersey",
     "countryCode": "US",
@@ -5363,7 +5498,7 @@
     "longitude": -74.00597,
     "mapX": 29.4428,
     "mapY": 27.381,
-    "artistCount": 14,
+    "artistCount": 16,
     "artists": [
       "Agnostic Front",
       "Anthrax",
@@ -5376,8 +5511,10 @@
       "Kiss",
       "Liquid Tension Experiment",
       "Nuclear Assault",
+      "Quicksand",
       "S.O.D.",
       "Spread Eagle",
+      "White Zombie",
       "Winter"
     ],
     "status": "matched",
@@ -5444,8 +5581,9 @@
     "longitude": -122.2708,
     "mapX": 16.0359,
     "mapY": 28.9976,
-    "artistCount": 1,
+    "artistCount": 2,
     "artists": [
+      "Machine Head",
       "Neurosis"
     ],
     "status": "matched",
@@ -5488,9 +5626,10 @@
     "longitude": -117.77617,
     "mapX": 17.2844,
     "mapY": 31.2906,
-    "artistCount": 1,
+    "artistCount": 2,
     "artists": [
-      "Fu Manchu"
+      "Fu Manchu",
+      "Throwdown"
     ],
     "status": "matched",
     "confidenceScore": 96.72
@@ -5676,6 +5815,28 @@
     "confidenceScore": 109.72
   },
   {
+    "id": "us-raleigh-caroline-du-nord",
+    "sourceLabel": "Raleigh, Caroline du Nord",
+    "countryCode": "US",
+    "matchedName": "Raleigh",
+    "toponymName": "Raleigh",
+    "adminName1": "Caroline du Nord",
+    "adminName2": "Comté de Wake",
+    "geonameId": 4487042,
+    "featureClass": "P",
+    "featureCode": "PPLA",
+    "latitude": 35.7721,
+    "longitude": -78.63861,
+    "mapX": 28.1559,
+    "mapY": 30.1266,
+    "artistCount": 1,
+    "artists": [
+      "Corrosion of Conformity"
+    ],
+    "status": "matched",
+    "confidenceScore": 109.52
+  },
+  {
     "id": "us-richmond-californie",
     "sourceLabel": "Richmond, Californie",
     "countryCode": "US",
@@ -5713,9 +5874,10 @@
     "longitude": -77.46026,
     "mapX": 28.4833,
     "mapY": 29.1368,
-    "artistCount": 1,
+    "artistCount": 2,
     "artists": [
-      "Gwar"
+      "Gwar",
+      "Lamb of God"
     ],
     "status": "matched",
     "confidenceScore": 109.03
@@ -5850,7 +6012,7 @@
     "longitude": -122.41942,
     "mapX": 15.9946,
     "mapY": 29.0139,
-    "artistCount": 9,
+    "artistCount": 10,
     "artists": [
       "Blue Cheer",
       "Dead Kennedys",
@@ -5860,6 +6022,7 @@
       "Fantômas",
       "King Woman",
       "Possessed",
+      "Skinlab",
       "Vain"
     ],
     "status": "matched",
@@ -5888,6 +6051,28 @@
     ],
     "status": "matched",
     "confidenceScore": 110.0
+  },
+  {
+    "id": "us-santa-barbara-californie",
+    "sourceLabel": "Santa Barbara, Californie",
+    "countryCode": "US",
+    "matchedName": "Santa Barbara",
+    "toponymName": "Santa Barbara",
+    "adminName1": "Californie",
+    "adminName2": "Comté de Santa Barbara",
+    "geonameId": 5392952,
+    "featureClass": "P",
+    "featureCode": "PPLA2",
+    "latitude": 34.42083,
+    "longitude": -119.69819,
+    "mapX": 16.7505,
+    "mapY": 30.8773,
+    "artistCount": 1,
+    "artists": [
+      "DevilDriver"
+    ],
+    "status": "matched",
+    "confidenceScore": 108.44
   },
   {
     "id": "us-santa-monica-californie",
