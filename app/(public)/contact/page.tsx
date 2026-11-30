@@ -36,10 +36,10 @@ export default function ContactPage() {
         </h1>
 
         <a
-          href="mailto:yem@interference-metalicielle.fr"
+          href="mailto:yem@interferencemetalicielle.fr"
           className="contactSignal__email"
         >
-          yem@interference-metalicielle.fr
+          yem@interferencemetalicielle.fr
         </a>
 
         <a
@@ -75,20 +75,20 @@ export default function ContactPage() {
               aria-label={`Visiter le site officiel de ${partner.name}`}
             >
               {partner.support ? (
-  <div className="contactPartner__support">
-    <span>YEM soutient</span>
-    <strong>Le Metal uni contre les incendies</strong>
-  </div>
-) : (
-  <div
-    className="contactPartner__support contactPartner__support--placeholder"
-    aria-hidden="true"
-  >
-    <span>YEM soutient</span>
-    <strong>Le Metal uni contre les incendies</strong>
-  </div>
-)}
-              
+                <div className="contactPartner__support">
+                  <span>YEM soutient</span>
+                  <strong>Le Metal uni contre les incendies</strong>
+                </div>
+              ) : (
+                <div
+                  className="contactPartner__support contactPartner__support--placeholder"
+                  aria-hidden="true"
+                >
+                  <span>YEM soutient</span>
+                  <strong>Le Metal uni contre les incendies</strong>
+                </div>
+              )}
+
               <img
                 src={partner.image}
                 alt={partner.name}

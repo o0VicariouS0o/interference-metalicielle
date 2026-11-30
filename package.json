@@ -9,7 +9,8 @@
     "lint": "eslint",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "completer-emission": "node scripts/completer-emission.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.108.2",
