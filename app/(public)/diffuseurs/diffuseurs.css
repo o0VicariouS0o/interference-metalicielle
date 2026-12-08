@@ -1,0 +1,104 @@
+.diffPage{max-width:1200px;margin:auto;padding:clamp(12px,2.5vw,32px);display:grid;gap:16px;min-width:0}
+.diffPage h1,.diffPage h2{text-transform:uppercase;font-weight:750;line-height:1.15;margin:0 0 8px}
+.diffPage h1{font-size:clamp(1.45rem,3vw,2.4rem)}
+.diffPage h2{font-size:clamp(1rem,1.8vw,1.3rem)}
+.diffIntro{padding:4px 0}.diffIntro>p:last-child{color:#c6bbb1;font-style:italic}
+.diffKicker{color:#e77b69;display:flex;align-items:center;gap:8px;margin-bottom:8px;letter-spacing:.12em}
+.diffResources{display:grid;grid-template-columns:1.15fr 1fr;gap:12px;min-width:0}
+.diffPanel{padding:clamp(12px,2vw,24px);min-width:0;background:linear-gradient(130deg,rgba(35,25,22,.55),rgba(4,4,4,.78))}
+.diffAudio{border-color:rgba(200,49,31,.65)}
+.diffAction{display:flex;align-items:center;justify-content:center;gap:10px;padding:12px 16px;min-height:44px;border:1px solid #8f7565;background:#211a17;color:#f5eee7;font-weight:750;text-transform:uppercase;text-align:center;cursor:pointer;text-decoration:none;line-height:1.25}
+.diffActionPrimary{background:#a72b1e;border-color:#dc5745;color:white}.diffAction:hover{filter:brightness(1.2)}
+.diffDemo{display:grid;gap:8px}.diffDemo audio{width:100%;height:44px;color-scheme:dark}.diffLink{display:inline-block;color:#ef9c8c;text-decoration:underline;padding:5px 0}.diffMeta{font-family:var(--font-mono);font-size:.75rem;color:#b5aaa1}
+.diffPdfBody{display:grid;grid-template-columns:76px minmax(0,1fr);align-items:center;gap:14px}.diffPdfBody img{width:100%;height:auto;border:1px solid #6b5347}
+.diffStats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:12px 0}.diffStats>div{display:flex;flex-direction:column-reverse;justify-content:flex-end;align-items:center;text-align:center;border:1px solid var(--color-border);padding:10px 4px;background:#0c0a09}.diffStats dd{font:700 clamp(1.4rem,3vw,2rem)/1.2 var(--font-mono);font-variant-numeric:tabular-nums}.diffStats dt{font-size:.75rem;color:#c4b8af;margin-top:5px;overflow-wrap:anywhere}
+.diffPresentation{display:grid;grid-template-columns:1.4fr 1fr;gap:16px;align-items:center}.diffPresentation img{width:100%;height:auto}.diffFacts{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.diffFacts span{border:1px solid #59443a;padding:5px 8px;font-size:.75rem;text-transform:uppercase;font-family:var(--font-mono)}
+.diffConditions{list-style:square;padding-left:20px;margin:8px 0 12px}.diffConditions li{margin:4px 0}.diffConditions li::marker{color:#c8311f}.diffContact{text-align:center}.diffContact p{margin:8px 0;overflow-wrap:anywhere}.diffContact .diffAction{width:fit-content;margin:12px auto 0}
+@media(max-width:767px){.diffResources,.diffPresentation{grid-template-columns:1fr}.diffStats{grid-template-columns:repeat(3,minmax(0,1fr))}.diffPage{gap:10px}.diffPdfBody{grid-template-columns:54px minmax(0,1fr)}}
+@media(max-width:360px){.diffStats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Déclinaison locale : aucun changement au lecteur IM original. */
+.diffTerminal{min-width:0;display:grid;gap:8px}
+/* Couverture : retrait dans la fenêtre pour éviter le masquage par la façade. */
+.diffTerminal .imPlayer__visualWindow {
+  display:grid;
+  place-items:center;
+}
+.diffTerminal .imPlayer__visualWindow img.imPlayer__visualImage {
+  display:block;
+  width:80%;
+  height:80%;
+  max-width:80%;
+  max-height:80%;
+  object-fit:contain;
+  object-position:center;
+  transform:none;
+  margin:0;
+}
+.diffTerminal .imPlayer__title{font-size:clamp(16px,2.1cqw,30px);margin:14.8% 0 0;text-transform:none;line-height:1.2}
+.diffTerminal .imPlayer__description{margin:5% 0;transform:none}
+.diffTerminal .diffTerminalPlay{pointer-events:auto;min-height:0;padding:3% 4%;font-size:clamp(10px,1.15cqw,16px);width:100%;margin-top:5%}
+.diffTerminal .imPlayer__playlist{font-size:clamp(9px,1.05cqw,15px);padding-inline:1%;letter-spacing:0;text-align:center}
+.diffTerminal .imPlayer__playlist::after{right:4%}
+.diffTerminal .imPlayer__metaList dt{font-size:clamp(7px,.78cqw,11px);letter-spacing:.03em}
+.diffTerminal .imPlayer__metaList dd{font-size:clamp(10px,1.2cqw,17px);margin:2% 0 0}
+.diffTerminal .imPlayer__metaList .diffTerminalPair{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center}
+.diffTerminalDownloads{display:flex;flex-wrap:wrap;justify-content:center;gap:24px}
+.diffTerminalQuick{display:none}
+@media(max-width:900px){.diffTerminalQuick{display:grid;gap:8px}.diffTerminal .imPlayer{max-width:100%;overflow-x:auto}}
+
+/* V4 — finitions locales du terminal diffuseurs. */
+.diffTerminal .imPlayer__mainInfo .imPlayer__title{margin-bottom:0}
+.diffTerminal .imPlayer__mainInfo .imPlayer__description{margin:2% 0 0;font-size:clamp(10px,1.05cqw,15px);line-height:1.35}
+.diffTerminal .diffTerminalPlay{margin-top:4%;padding:3% 4%}
+.diffTerminalFacts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.45cqw;margin-top:3%}
+.diffTerminalFacts span{border:1px solid #62574c;background:#171513b3;padding:.45cqw .25cqw;text-align:center;text-transform:uppercase;font-family:var(--font-mono);font-size:clamp(8px,.88cqw,13px);line-height:1.2;color:#eee5da}
+.diffTerminalFormat{margin:3% 0 0;text-align:center;font-family:var(--font-mono);font-size:clamp(8px,.8cqw,12px);color:#c6bbb1;line-height:1.2}
+.diffTerminal .imPlayer__metaList>div,.diffTerminal .diffTerminalPair>div{display:flex;flex-direction:column-reverse;align-items:center;justify-content:center;text-align:center;min-width:0}
+.diffTerminal .imPlayer__metaList>div{padding:2% 3%}
+.diffTerminal .imPlayer__metaList dt{font-size:clamp(8px,.78cqw,12px);line-height:1.2;color:#e0d7cb;margin-top:.25cqw}
+.diffTerminal .imPlayer__metaList dd{font-size:clamp(18px,2.1cqw,32px);font-weight:750;line-height:1.05;margin:0;color:#f5eee7;font-variant-numeric:tabular-nums;white-space:nowrap}
+.diffTerminal .imPlayer__metaList .diffTerminalPair{display:grid;grid-template-columns:1fr 1fr;gap:3%}
+.diffTerminal .diffTerminalPair dd{font-size:clamp(13px,1.5cqw,23px)}
+.diffTerminal .diffTerminalPair dt{font-size:clamp(7px,.68cqw,10px)}
+.diffTerminal .imPlayer__visualLabels strong,.diffTerminal .imPlayer__id,.diffTerminal .imPlayer__metaTitle,.diffTerminal .imPlayer__progressLabels strong{color:#f18a77}
+.diffTerminal .imPlayer__playlist{font-weight:700;color:#f5eee7;font-size:clamp(10px,1.05cqw,16px);padding-inline:1% 9%}
+.diffCoverLink{position:absolute;left:var(--im-visual-x,3.9%);top:var(--im-visual-y,25.1%);width:var(--im-visual-width,29.5%);height:var(--im-visual-height,48.9%);pointer-events:auto;cursor:pointer}
+.diffCoverLink:focus-visible,.diffTerminal a:focus-visible,.diffTerminal button:focus-visible{outline:2px solid #f18a77;outline-offset:2px}
+.diffTerminalDownloads{gap:10px;margin:4px 0}
+.diffTerminalDownloads .diffAction{font-size:.8rem;min-height:44px}
+
+/* V5 : contenu indépendant des décalages du lecteur d'archives. */
+.diffTerminal .imPlayer__content > .diffTerminalId {
+  position:absolute; left:40%; top:2.7%; width:36%; margin:0;
+  color:#f18a77; transform:none;
+}
+.diffTerminal .imPlayer__mainInfo {
+  left:40.2%; top:16.1%; width:34.2%; height:34.8%;
+  box-sizing:border-box; padding:0 .55cqw;
+  display:flex; flex-direction:column; justify-content:space-evenly;
+  gap:.35cqw; overflow:visible;
+}
+.diffTerminal .imPlayer__mainInfo > * { flex-shrink:0; }
+.diffTerminal .imPlayer__mainInfo .imPlayer__title {
+  margin:0; transform:none; font-size:clamp(16px,2.1cqw,30px); line-height:1.15;
+}
+.diffTerminal .imPlayer__mainInfo .imPlayer__description {
+  display:block; margin:0; transform:none; max-width:none;
+  overflow:visible; -webkit-line-clamp:unset; font-size:clamp(10px,1.05cqw,15px); line-height:1.35;
+}
+.diffTerminal .imPlayer__mainInfo .diffTerminalPlay { margin:0; padding:.9cqw .4cqw; }
+.diffTerminal .diffTerminalFacts { margin:0; gap:.45cqw; }
+.diffTerminal .diffTerminalFacts span { font-size:clamp(9px,1cqw,14px); padding:.55cqw .2cqw; }
+.diffTerminal .diffTerminalFormat { margin:0; font-size:clamp(8px,.85cqw,12px); }
+.diffTerminal .imPlayer__playlist {
+  box-sizing:border-box; left:81%; width:14%; padding:0 1.5cqw 0 .4cqw;
+  justify-content:center; text-align:center; line-height:1.2;
+  font-size:clamp(9px,1.05cqw,15px);
+}
+.diffTerminal .imPlayer__playlist::after { position:absolute; right:.45cqw; top:50%; transform:translateY(-50%); margin:0; }
+.diffTerminal .imPlayer__visualLabels > span {
+  position:absolute; left:0; top:3.7cqw; width:100%; text-align:center;
+}
+.diffTerminalDownloads .diffAction { width:min(100%, 210px); }
+.diffTerminal > .diffMeta { text-align:center; }

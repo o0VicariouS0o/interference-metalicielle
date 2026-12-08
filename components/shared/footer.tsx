@@ -84,6 +84,7 @@ export function Footer() {
 
             <ul>
               <li><Link href="/contact">Contact</Link></li>
+              <li><Link href="/diffuseurs/">Diffuseurs</Link></li>
               <li><Link href="/im">Transmissions</Link></li>
               <li><Link href="/net">Réseau NET</Link></li>
               <li><Link href="/yem">Journal YEM</Link></li>
