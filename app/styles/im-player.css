@@ -178,7 +178,7 @@
   width: var(--im-main-width);
   height: var(--im-main-height);
 
-  overflow: hidden;
+  overflow: visible;
 }
 
 .imPlayer__id {
