@@ -552,8 +552,9 @@
     "longitude": -123.11934,
     "mapX": 15.8002,
     "mapY": 22.6391,
-    "artistCount": 3,
+    "artistCount": 4,
     "artists": [
+      "3 Inches of Blood",
       "Devin Townsend",
       "Devin Townsend Project",
       "Strapping Young Lad"
@@ -2410,6 +2411,28 @@
     "confidenceScore": 96.4
   },
   {
+    "id": "gb-leicester-angleterre",
+    "sourceLabel": "Leicester, Angleterre",
+    "countryCode": "GB",
+    "matchedName": "Leicester",
+    "toponymName": "Leicester",
+    "adminName1": "Angleterre",
+    "adminName2": "Leicester",
+    "geonameId": 2644668,
+    "featureClass": "P",
+    "featureCode": "PPLA2",
+    "latitude": 52.6386,
+    "longitude": -1.13169,
+    "mapX": 49.6856,
+    "mapY": 20.7563,
+    "artistCount": 1,
+    "artists": [
+      "Black Widow"
+    ],
+    "status": "matched",
+    "confidenceScore": 109.35
+  },
+  {
     "id": "gb-liverpool-angleterre",
     "sourceLabel": "Liverpool, Angleterre",
     "countryCode": "GB",
@@ -3550,13 +3573,14 @@
     "longitude": 10.74609,
     "mapX": 52.985,
     "mapY": 16.7151,
-    "artistCount": 5,
+    "artistCount": 6,
     "artists": [
       "Dimmu Borgir",
       "Mysticum",
       "Red Harvest",
       "Satyricon",
-      "Tsjuder"
+      "Tsjuder",
+      "Ulver"
     ],
     "status": "matched",
     "confidenceScore": 101.05
@@ -4826,9 +4850,10 @@
     "longitude": -106.48693,
     "mapX": 20.4203,
     "mapY": 32.3563,
-    "artistCount": 1,
+    "artistCount": 2,
     "artists": [
-      "Pissing Razors"
+      "Pissing Razors",
+      "The Mars Volta"
     ],
     "status": "matched",
     "confidenceScore": 109.75
